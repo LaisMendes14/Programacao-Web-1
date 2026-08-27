@@ -1,0 +1,25 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background-color: #f4f6f8;
+  color: #333333;
+  padding: 20px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+}
+
+.card {
+  background-color: #5b8def;
+  color: white;
+  border-radius: 6px;
+  padding: 30px;
+  text-align: center;
+}
+
+.card h2 {
+  margin-top: 0;
+}
